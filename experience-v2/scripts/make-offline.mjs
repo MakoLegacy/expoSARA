@@ -44,7 +44,7 @@ html = html.replace(photoPattern, (_all, before, after) =>
   before + "data:image/webp;base64," + imageData.toString("base64") + after);
 // Preserve both QR displays without network access. The public online version
 // keeps the same genuine QR resource served by GitHub Pages.
-const qrPattern = /(<img\b[^>]*\bsrc=["'])([^"']*qr-sara\.svg)(["'][^>]*>)/gi;
+const qrPattern = /(<img\b[^>]*\bsrc=["'])([^"']*qr-sara\.svg(?:\?v=\d+)?)(["'][^>]*>)/gi;
 const qrCount = (html.match(/qr-sara\.svg/g) || []).length;
 if (qrCount !== 2) {
   throw new Error("Se esperaban dos referencias al QR en la presentación.");
