@@ -136,8 +136,11 @@ assert(html.includes('id="sara-qr-dialog"'),"Presenter can enlarge the QR for th
 assert.equal((html.match(/assets\/qr-sara\.svg/g)||[]).length,2,"QR in slide and modal");
 assert(html.includes('Código QR: abre el mapa web de S.A.R.A.'),"QR has accessible description");
 assert(html.includes('href="https://antasecurity.com/"'),"Real system URL is linked");
-assert(qrSvg.includes('viewBox="0 0 37 37"') && qrSvg.includes('fill="#ffffff"'),"Vector QR has white quiet-zone");
-assert(qrSvg.includes('<path fill="#000000" d="M4 4h7'),"Vector QR has high-contrast encoded modules");
+assert(qrSvg.includes('viewBox="0 0 37 37"') && qrSvg.includes('fill="#fff"'),"Vector QR has white quiet-zone");
+assert(qrSvg.includes('<path fill="#000" d="M4 4h7'),"Vector QR has high-contrast encoded modules");
+assert(qrSvg.includes('<desc>https://antasecurity.com/</desc>'),"QR is generated for the official new site");
+assert(html.includes('qr-sara.svg?v=20261130'),"QR cache is invalidated for the updated domain");
+assert(!html.includes("antito-yanac.github.io/sara"),"Legacy S.A.R.A. links are absent");
 assert(css.includes("V6.2 — Scannable QR installed"),"Responsive slide 03 QR styles included");
 assert(main.includes('const saraQrDialog = document.querySelector("#sara-qr-dialog")'),"QR enlargement logic connected");
 
