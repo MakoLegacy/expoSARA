@@ -48,7 +48,7 @@ assert.equal((html.match(/class="zone-item beat"/g)||[]).length,4,"4 zones");
 assert.equal((html.match(/class="value-row beat"/g)||[]).length,3,"3 stakeholders");
 assert.equal((html.match(/class="future-step beat"/g)||[]).length,3,"3 future priorities");
 assert(html.includes("https://qr.keraunos.co/t/mHMsMSjw7fLzlVFzMsh9K99cFG7tiC"));
-assert(html.includes("https://antito-yanac.github.io/sara/"));
+assert(html.includes("https://antasecurity.com/"));
 assert(html.includes('id="continuity-track"'),"Progressively revealed contingency stage retained");
 assert(html.includes('data-stage="api"') && html.includes('data-stage="motors"') && html.includes('data-stage="keraunos"') && html.includes('data-stage="strike"'),"API-first continuity flow");
 assert(html.includes("API KERAUNOS"),"Primary API scenario clearly labeled");
@@ -135,7 +135,7 @@ assert(html.includes('id="show-sara-qr"'),"Slide 03 must visibly contain the QR"
 assert(html.includes('id="sara-qr-dialog"'),"Presenter can enlarge the QR for the auditorium");
 assert.equal((html.match(/assets\/qr-sara\.svg/g)||[]).length,2,"QR in slide and modal");
 assert(html.includes('Código QR: abre el mapa web de S.A.R.A.'),"QR has accessible description");
-assert(html.includes('href="https://antito-yanac.github.io/sara/"'),"Real system URL is linked");
+assert(html.includes('href="https://antasecurity.com/"'),"Real system URL is linked");
 assert(qrSvg.includes('viewBox="0 0 37 37"') && qrSvg.includes('fill="#ffffff"'),"Vector QR has white quiet-zone");
 assert(qrSvg.includes('<path fill="#000000" d="M4 4h7'),"Vector QR has high-contrast encoded modules");
 assert(css.includes("V6.2 — Scannable QR installed"),"Responsive slide 03 QR styles included");
