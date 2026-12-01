@@ -55,7 +55,7 @@ Esta versión reconstruye la presentación como un recorrido de la misma imagen 
 
 - Capítulos 01 al 06 con los temas originales, resumidos en pantallas más legibles.
 - Keraunos: enlace original https://qr.keraunos.co/t/mHMsMSjw7fLzlVFzMsh9K99cFG7tiC (capítulo 02).
-- S.A.R.A.: enlace original https://antito-yanac.github.io/sara/ (capítulos 03 y 05).
+- S.A.R.A.: enlace oficial https://antasecurity.com/ (capítulos 03 y 05).
 - Información de StrikeGuard y Keraunos en diálogos accesibles.
 - Simulación interactiva de redundancia del capítulo 06: falla API → tres motores (fallan por separado) → Keraunos manual → StrikeGuard manual. Incluye reiniciar la simulación.
 
