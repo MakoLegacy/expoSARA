@@ -31,7 +31,8 @@ assert(js.includes('extendContinuity("strike","keraunos-strike"'));
 assert.equal((js.match(/function markActive\(/g)||[]).length,1,"Do not redefine slide-nav function");
 assert.equal((js.match(/function markBackupActive\(/g)||[]).length,1,"Fallback has distinct activation function");
 assert(css.includes(".continuity-viewport"));
-assert(html.includes("https://antito-yanac.github.io/sara/"));
+assert(html.includes("https://antasecurity.com/"));
 assert(html.includes("https://qr.keraunos.co/t/mHMsMSjw7fLzlVFzMsh9K99cFG7tiC"));
 
+assert(!html.includes("antito-yanac.github.io/sara"),"Legacy S.A.R.A. destination must be absent");
 console.log("Approved V4 checks passed: official name, cover, larger flow, progressive fallback and SARA logo.");
